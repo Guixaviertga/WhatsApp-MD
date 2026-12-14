@@ -1,7 +1,7 @@
 {
   "language_name": "Français",
   "greeting": "Bonjour ! 👋 Je suis un bot automatique. Quelqu'un vous répondra bientôt.",
-  "menu_title": "📋 *Menu des commandes*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *Menu des commandes*",
   "menu_footer": "Envoyez une commande en utilisant le préfixe \"{prefix}\"",
   "cmd_ping": "🏓 Pong ! Temps de réponse : {ms} ms",
   "cmd_lang_usage": "Utilisation : {prefix}lang <code>\nLangues disponibles : {available}",

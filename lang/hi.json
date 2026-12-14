@@ -1,7 +1,7 @@
 {
   "language_name": "हिन्दी",
   "greeting": "नमस्ते! 👋 मैं एक स्वचालित बॉट हूँ। जल्द ही कोई आपको जवाब देगा।",
-  "menu_title": "📋 *कमांड मेनू*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *कमांड मेनू*",
   "menu_footer": "\"{prefix}\" प्रीफिक्स का उपयोग करके एक कमांड भेजें",
   "cmd_ping": "🏓 पोंग! प्रतिक्रिया समय: {ms} ms",
   "cmd_lang_usage": "उपयोग: {prefix}lang <कोड>\nउपलब्ध भाषाएँ: {available}",

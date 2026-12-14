@@ -1,5 +1,5 @@
 {
-  "name": "levanter-md",
+  "name": "xavier-md",
   "version": "1.0.0",
   "description": "Bot de WhatsApp em Node.js com suporte a múltiplas sessões, respostas automáticas multilíngues, visualização de status, confirmação de leitura, rejeição automática de chamadas e criação de figurinhas.",
   "main": "index.js",

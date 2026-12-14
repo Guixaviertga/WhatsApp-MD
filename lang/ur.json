@@ -1,7 +1,7 @@
 {
   "language_name": "اردو",
   "greeting": "ہیلو! 👋 میں ایک خودکار بوٹ ہوں۔ جلد ہی کوئی آپ کو جواب دے گا۔",
-  "menu_title": "📋 *کمانڈ مینو*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *کمانڈ مینو*",
   "menu_footer": "\"{prefix}\" پریفکس استعمال کر کے ایک کمانڈ بھیجیں",
   "cmd_ping": "🏓 پونگ! جوابی وقت: {ms} ms",
   "cmd_lang_usage": "استعمال: {prefix}lang <کوڈ>\nدستیاب زبانیں: {available}",

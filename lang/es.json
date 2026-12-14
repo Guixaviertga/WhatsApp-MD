@@ -1,7 +1,7 @@
 {
   "language_name": "Español",
   "greeting": "¡Hola! 👋 Soy un bot automático. Pronto alguien te responderá.",
-  "menu_title": "📋 *Menú de comandos*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *Menú de comandos*",
   "menu_footer": "Envía un comando usando el prefijo \"{prefix}\"",
   "cmd_ping": "🏓 ¡Pong! Tiempo de respuesta: {ms} ms",
   "cmd_lang_usage": "Uso: {prefix}lang <código>\nIdiomas disponibles: {available}",

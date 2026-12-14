@@ -1,7 +1,7 @@
 {
   "language_name": "中文",
   "greeting": "你好！👋 我是自动机器人，很快会有人回复你。",
-  "menu_title": "📋 *命令菜单*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *命令菜单*",
   "menu_footer": "使用前缀 \"{prefix}\" 发送命令",
   "cmd_ping": "🏓 Pong！响应时间：{ms} 毫秒",
   "cmd_lang_usage": "用法：{prefix}lang <代码>\n可用语言：{available}",

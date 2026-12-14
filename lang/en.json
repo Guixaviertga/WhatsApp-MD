@@ -1,7 +1,7 @@
 {
   "language_name": "English",
   "greeting": "Hello! 👋 I'm an automated bot. Someone will reply to you soon.",
-  "menu_title": "📋 *Command menu*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *Command menu*",
   "menu_footer": "Send a command using the prefix \"{prefix}\"",
   "cmd_ping": "🏓 Pong! Response time: {ms} ms",
   "cmd_lang_usage": "Usage: {prefix}lang <code>\nAvailable languages: {available}",

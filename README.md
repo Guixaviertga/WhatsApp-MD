@@ -1,4 +1,4 @@
-# Levanter-MD
+# Xavier-MD
 
 Bot de WhatsApp completo em **Node.js**, construído sobre [Baileys](https://github.com/WhiskeySockets/Baileys) v7 — pacote `baileys` (conexão multi-dispositivo, sem precisar de navegador/Puppeteer) — com uma estrutura de projeto inspirada no [Levanter](https://github.com/lyfe00011/levanter): núcleo em `lib/`, comandos em `plugins/` (mais `eplugins/` para plugins instalados em runtime), banco de dados local em `lib/db/`, traduções em `lang/` e mídia em `media/`.
 
@@ -104,7 +104,7 @@ Use `.env` **ou** `config.json` (o `.env` tem prioridade se os dois existirem �
 | `AUTO_REACT_STATUS` | Reagir automaticamente aos status vistos | `false` |
 | `AUTO_REJECT_CALLS` | Rejeitar chamadas automaticamente | `true` |
 | `AUTO_REPLY_ENABLED` | Ativa as respostas automáticas por palavra-chave (filtros por chat) | `true` |
-| `STICKER_PACK_NAME` / `STICKER_PACK_AUTHOR` | Metadados padrão das figurinhas | `Levanter-MD` / `Meu Bot` |
+| `STICKER_PACK_NAME` / `STICKER_PACK_AUTHOR` | Metadados padrão das figurinhas | `Xavier-MD` / `Xavier-MD Bot` |
 | `STICKER_MAX_DURATION` | Trecho máximo (segundos) aproveitado de vídeo/gif | `15` |
 | `API_ENABLED` / `API_PORT` | Liga o esqueleto de API HTTP (`lib/api.js`, ainda sem rotas) | `false` / `3000` |
 | `LOG_LEVEL` | Nível de log do bot (`trace`, `debug`, `info`, `warn`, `error`) | `info` |
@@ -293,10 +293,10 @@ Para manter rodando em segundo plano:
 
 ```bash
 pkg install -y tmux
-tmux new -s levanter-md
+tmux new -s xavier-md
 npm start
 # Ctrl+B depois D para sair sem encerrar o processo
-# "tmux attach -t levanter-md" para voltar
+# "tmux attach -t xavier-md" para voltar
 ```
 
 Ative "Manter Termux acordado" nas configurações do app e desative a otimização de bateria para o Termux, para evitar que o Android mate o processo.

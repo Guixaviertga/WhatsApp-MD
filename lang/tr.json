@@ -1,7 +1,7 @@
 {
   "language_name": "Türkçe",
   "greeting": "Merhaba! 👋 Ben otomatik bir botum. Yakında biri size yanıt verecek.",
-  "menu_title": "📋 *Komut menüsü*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *Komut menüsü*",
   "menu_footer": "\"{prefix}\" önekini kullanarak bir komut gönderin",
   "cmd_ping": "🏓 Pong! Yanıt süresi: {ms} ms",
   "cmd_lang_usage": "Kullanım: {prefix}lang <kod>\nMevcut diller: {available}",

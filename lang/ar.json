@@ -1,7 +1,7 @@
 {
   "language_name": "العربية",
   "greeting": "مرحبًا! 👋 أنا بوت آلي. سيقوم شخص ما بالرد عليك قريبًا.",
-  "menu_title": "📋 *قائمة الأوامر*",
+  "menu_title": "🤖 *Xavier-MD*\n📋 *قائمة الأوامر*",
   "menu_footer": "أرسل أمرًا باستخدام البادئة \"{prefix}\"",
   "cmd_ping": "🏓 بونغ! زمن الاستجابة: {ms} ms",
   "cmd_lang_usage": "الاستخدام: {prefix}lang <الرمز>\nاللغات المتاحة: {available}",

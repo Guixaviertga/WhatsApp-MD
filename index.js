@@ -8,7 +8,7 @@ const logger = createLogger('bootstrap');
 async function main() {
   logger.info(
     { sessions: config.sessionIds, language: config.defaultLanguage },
-    'Iniciando Levanter-MD',
+    'Iniciando Xavier-MD',
   );
 
   // Aviso visível (não só no log JSON) com a configuração de login
@@ -33,7 +33,7 @@ async function main() {
   startApi();
 
   process.on('SIGINT', () => {
-    logger.info('Encerrando Levanter-MD...');
+    logger.info('Encerrando Xavier-MD...');
     process.exit(0);
   });
 }
